@@ -1,0 +1,12 @@
+# Test Case 4: Long Collinear Lines + Isolated Point (10 points)
+10
+0 2
+1 2
+2 2
+3 2
+4 2
+2 0
+2 1
+2 3
+2 4
+5 5

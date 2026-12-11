@@ -1,0 +1,16 @@
+# Test Case 5: Irregular Dense Plane (14 points)
+14
+0 1
+0 3
+0 4
+1 0
+1 1
+1 3
+2 2
+2 4
+3 0
+3 2
+3 3
+4 1
+4 3
+4 4
