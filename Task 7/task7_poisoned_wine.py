@@ -93,7 +93,6 @@ def buildSchedule(actions, testers, k):
     return schedule
 
 
-# ------------------------- Function 5 --------------------------------
 # simulateTests(schedule, poisoned)
 # Input : schedule = output of buildSchedule (schedule[t][day] = barrels)
 #         poisoned = the number of the poisoned barrel (we pretend)
@@ -112,7 +111,6 @@ def simulateTests(schedule, poisoned):
     return deaths
 
 
-# ------------------------- Function 6 --------------------------------
 # designWineTests(testers)
 # Input : testers = how many testers the king has (10, 8, 3, ...)
 # Output: (possible, schedule, decoder)
